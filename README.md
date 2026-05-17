@@ -1,4 +1,4 @@
-# @appneural/plugin-hashtags
+# @appneural/cli-plugin-hashtags
 
 plugin-hashtags plugin for APPNEURAL CLI
 
